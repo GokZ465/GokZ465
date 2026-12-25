@@ -1,48 +1,70 @@
-![Gokul Eswaran Sabapathy — Software, Cloud, Data and AI](./assets/profile-banner.png)
-
 <p align="center">
-  <strong>MEng ECE · University of Waterloo · Software Engineer</strong><br>
-  <a href="https://gokz-portfolio.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/gokul465/">LinkedIn</a> ·
-  <a href="https://scholar.google.com/citations?user=b3CAvPYAAAAJ&hl=en">Google Scholar</a>
+  <img src="./assets/workbench.svg" alt="GOKZ Workbench — Gokul Eswaran Sabapathy. Build what's missing. Software, cloud, data and applied AI." width="100%" />
+</p>
+<p align="center">
+  <strong>MEng ECE @ University of Waterloo</strong> · Enterprise software engineering experience
+</p>
+<p align="center">
+  <a href="https://gokz-portfolio.vercel.app/"><b>Portfolio ↗</b></a>&nbsp; · &nbsp;<a href="https://www.linkedin.com/in/gokul465/"><b>LinkedIn ↗</b></a>&nbsp; · &nbsp;<a href="https://scholar.google.com/citations?user=b3CAvPYAAAAJ&hl=en"><b>Research ↗</b></a>
 </p>
 
----
+I turn everyday inconveniences into useful software. Sometimes that means spending hours automating something that took five minutes. From student-facing tools to enterprise applications, I like building around real problems.
 
-## Hey, I'm Gokul.
+<img width="100%" src="./assets/data-stream.svg" alt="" />
 
-I like turning everyday inconveniences into software. From student-facing tools to enterprise applications, I build with the user and the problem in mind.
+## Things I've built
 
-**Currently:** pursuing my MEng in Electrical and Computer Engineering at the University of Waterloo, exploring cloud engineering, data platforms and practical AI.
+<p align="center">
+  <a href="https://github.com/GokZ465/oechooser"><img width="49%" src="./assets/elective.svg" alt="Elective Chooser — React, Vite and Firebase university course-selection app" /></a>
+  <a href="https://github.com/GokZ465/dp700-fabric-lab"><img width="49%" src="./assets/fabric.svg" alt="FabricLab — browser-based data engineering learning simulator" /></a>
+  <a href="https://github.com/GokZ465/OpportunityRadar"><img width="49%" src="./assets/radar.svg" alt="OpportunityRadar — student opportunity tracking prototype" /></a>
+  <a href="https://github.com/GokZ465/Eduanceapp"><img width="49%" src="./assets/eduance.svg" alt="Eduance — team-built Flutter learning app; TekSpark 2021 hackathon runner-up" /></a>
+</p>
 
-| Software & architecture | Cloud & data | Applied AI & products |
-| --- | --- | --- |
-| Java, Spring Boot, Angular, React | AWS, SQL, Firebase, Python | AI-assisted workflows, student tools, product prototypes |
+<p align="center">
+  <a href="https://oechooser.vercel.app/">Elective Chooser demo</a> · <a href="https://dp700-fabric-lab.sandymirth16.chatgpt.site">Try FabricLab</a> · <a href="https://github.com/GokZ465/Library-React-NextJS">Library management</a> · <a href="https://github.com/GokZ465/bookingApp">Travel booking prototype</a>
+</p>
 
-## Featured work
+<img width="100%" src="./assets/data-stream.svg" alt="" />
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Elective Chooser** | React, Vite and Firebase application for a real university course-selection workflow | [Source](https://github.com/GokZ465/oechooser) · [Demo](https://oechooser.vercel.app/) |
-| **FabricLab** | Browser-based learning simulator for data pipelines, SQL, KQL and PySpark concepts | [Source](https://github.com/GokZ465/dp700-fabric-lab) · [Try it](https://dp700-fabric-lab.sandymirth16.chatgpt.site) |
-| **OpportunityRadar** | OutSystems prototype for discovering and tracking student opportunities | [Docs](https://github.com/GokZ465/OpportunityRadar) |
-| **Eduance** | Team-built Flutter and Firebase educational app with Dialogflow; TekSpark'21 runner-up | [Source](https://github.com/GokZ465/Eduanceapp) |
-| **Library Management App** | React and Firebase interface for book discovery, authentication and administration | [Source](https://github.com/GokZ465/Library-React-NextJS) |
-| **Booking App** | Next.js and Firebase travel-search and booking UI prototype | [Source](https://github.com/GokZ465/bookingApp) |
+## Engineering toolkit
 
-## Experience & research
+<table>
+  <tr>
+    <td><b>Backend &amp; systems</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express,git" alt="Java, Spring Boot, Node.js, Express and Git" height="40" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend &amp; mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,react,angular,nextjs,flutter" alt="JavaScript, TypeScript, React, Angular, Next.js and Flutter" height="40" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,python,mysql,firebase" alt="AWS, Python, MySQL and Firebase" height="40" /></td>
+  </tr>
+</table>
 
-- **Enterprise engineering:** Experience at Tata Consultancy Services working with Java, Spring Boot, Angular and database optimization.
-- **Independent development:** Full-stack web applications for clients and student communities.
-- **IEEE ICNWC 2024:** Co-authored research on secure, auditable cloud data sharing. [Research profile](https://scholar.google.com/citations?user=b3CAvPYAAAAJ&hl=en)
-- **Community:** Former Microsoft Student Club founder and president; Hacktoberfest 2022 contributor.
+**Current explorations:** Microsoft Fabric data engineering, SQL, cloud architecture and agentic AI.
 
-## Certifications
+## Beyond the code
 
-- AWS Certified Cloud Practitioner (2024)
-- AWS Certified AI Practitioner (2026)
-- NPTEL Elite — online social media privacy and security
+- **Tata Consultancy Services** — enterprise software development with Java, Spring Boot, Angular and database optimization.
+- **IEEE ICNWC 2024** — co-authored research on secure, auditable cloud data sharing. [Research profile](https://scholar.google.com/citations?user=b3CAvPYAAAAJ&hl=en)
+- **University of Waterloo** — MEng in Electrical and Computer Engineering.
+- **Community** — former Microsoft Student Club founder and president, Hacktoberfest 2022 contributor and freelance developer.
 
----
+<p>
+  <img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-142f3a?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=2de2cf&amp;labelColor=0d1724" alt="AWS Certified Cloud Practitioner" />
+  <img src="https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-142f3a?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=2de2cf&amp;labelColor=0d1724" alt="AWS Certified AI Practitioner" />
+</p>
 
-<p align="center"><strong>Build useful things. Learn in public. Keep improving.</strong></p>
+<img width="100%" src="./assets/data-stream.svg" alt="" />
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GokZ465&amp;theme=github_dark" alt="Gokul's public GitHub contribution activity" width="98%" />
+</p>
+<p align="center"><a href="https://github.com/GokZ465?tab=repositories">Explore repositories</a> · <a href="https://github.com/GokZ465#js-contribution-activity">Contribution history</a></p>
+
+<p align="center"><samp>BUILD USEFUL THINGS / LEARN IN PUBLIC / KEEP IMPROVING</samp></p>
