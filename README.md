@@ -58,6 +58,8 @@ I turn everyday inconveniences into useful software. Sometimes that means spendi
   <img src="https://img.shields.io/badge/AWS%20Certified-AI%20Practitioner-142f3a?style=flat-square&amp;logo=amazonwebservices&amp;logoColor=2de2cf&amp;labelColor=0d1724" alt="AWS Certified AI Practitioner" />
 </p>
 
+AWS Certified Cloud Practitioner · AWS Certified AI Practitioner · NPTEL Elite (Privacy and Security in Online Social Media).
+
 <img width="100%" src="./assets/data-stream.svg" alt="" />
 
 ## GitHub activity
