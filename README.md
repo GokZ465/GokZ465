@@ -14,6 +14,12 @@ I turn everyday inconveniences into useful software. Sometimes that means spendi
 
 ## Things I've built
 
+### [GokZ Resume Parser ↗](https://www.agensi.io/skills/gokz-resume-parser-skill-matching-privacy-masking) · Python agent skill
+
+I built this to answer a question I kept running into when tailoring my resume. **Where did I actually demonstrate this skill?** The parser links matches to the lines that mention them, so a Python course project stays distinct from professional experience.
+
+[View on Agensi](https://www.agensi.io/skills/gokz-resume-parser-skill-matching-privacy-masking) · [Original React prototype](https://github.com/GokZ465/resume-parser)
+
 <p align="center">
   <a href="https://github.com/GokZ465/oechooser"><img width="49%" src="./assets/elective.svg" alt="Elective Chooser — React, Vite and Firebase university course-selection app" /></a>
   <a href="https://github.com/GokZ465/dp700-fabric-lab"><img width="49%" src="./assets/fabric.svg" alt="FabricLab — browser-based data engineering learning simulator" /></a>
