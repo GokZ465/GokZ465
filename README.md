@@ -2,23 +2,32 @@
   <img src="./assets/workbench.svg" alt="GOKZ Workbench — Gokul Eswaran Sabapathy. Build what's missing. Software, cloud, data and applied AI." width="100%" />
 </p>
 <p align="center">
-  <strong>MEng ECE @ University of Waterloo</strong> · Enterprise software engineering experience
+  <strong>MEng ECE @ University of Waterloo</strong> · Software engineer · Building AI agent tools, cloud &amp; data systems
 </p>
 <p align="center">
   <a href="https://gokz-portfolio.vercel.app/"><b>Portfolio ↗</b></a>&nbsp; · &nbsp;<a href="https://www.linkedin.com/in/gokul465/"><b>LinkedIn ↗</b></a>&nbsp; · &nbsp;<a href="https://scholar.google.com/citations?user=b3CAvPYAAAAJ&hl=en"><b>Research ↗</b></a>
 </p>
 
-I turn everyday inconveniences into useful software. Sometimes that means spending hours automating something that took five minutes. From student-facing tools to enterprise applications, I like building around real problems.
+I turn everyday inconveniences into useful software. My background is in enterprise Java/Spring Boot development, and I’m now building practical AI-agent tools, data engineering projects and cloud-backed applications. I care about small dependencies, reliable outputs, privacy and testing things end to end.
 
 <img width="100%" src="./assets/data-stream.svg" alt="" />
 
-## Things I've built
+## Agent tools | GokZ Studio
 
-### [GokZ Resume Parser ↗](https://www.agensi.io/skills/gokz-resume-parser-skill-matching-privacy-masking) · Python agent skill
+I package reusable workflows as standalone agent skills with structured outputs, practical examples and regression tests.
 
-I built this to answer a question I kept running into when tailoring my resume. **Where did I actually demonstrate this skill?** The parser links matches to the lines that mention them, so a Python course project stays distinct from professional experience.
+| Product | What it does | Status |
+| --- | --- | --- |
+| [GokZ Resume Parser](https://www.agensi.io/skills/gokz-resume-parser-skill-matching-privacy-masking) | Evidence-linked résumé extraction, job-requirement matching and configurable privacy masking. [Original prototype](https://github.com/GokZ465/resume-parser) | Live on Agensi |
+| [GokZ Student Opportunity Radar](https://agensi.io/skills/gokz-student-opportunity-radar-scholarships-internships) | Turns student scholarship and internship opportunities into eligibility checks, deadline-aware shortlists and structured exports. | Live on Agensi |
+| **GokZ Video Transcriber** | Local Whisper speech recognition, timestamp search and SRT/VTT/SBV caption workflows. | Built and tested |
+| **GokZ Shorts Studio** | Custom-duration video clips, aspect-ratio exports and caption rendering with FFmpeg. [Original prototype](https://github.com/GokZ465/Youtube-shorts) | Built and tested |
 
-[View on Agensi](https://www.agensi.io/skills/gokz-resume-parser-skill-matching-privacy-masking) · [Original React prototype](https://github.com/GokZ465/resume-parser)
+The two media skills passed 34 automated CLI tests in total, including real FFmpeg rendering, plus an offline speech-recognition smoke test. They work independently and can share timestamped transcript data.
+
+<img width="100%" src="./assets/data-stream.svg" alt="" />
+
+## Selected software projects
 
 <p align="center">
   <a href="https://github.com/GokZ465/oechooser"><img width="49%" src="./assets/elective.svg" alt="Elective Chooser — React, Vite and Firebase university course-selection app" /></a>
@@ -50,7 +59,7 @@ I built this to answer a question I kept running into when tailoring my resume. 
   </tr>
 </table>
 
-**Current explorations:** Microsoft Fabric data engineering, SQL, cloud architecture and agentic AI.
+**Current explorations:** Microsoft Fabric data engineering, SQL, cloud architecture, local speech recognition and agent-first automation.
 
 ## Beyond the code
 
