@@ -20,8 +20,8 @@ I package reusable workflows as standalone agent skills with structured outputs,
 | --- | --- | --- |
 | [GokZ Resume Parser](https://www.agensi.io/skills/gokz-resume-parser-skill-matching-privacy-masking) | Evidence-linked résumé extraction, job-requirement matching and configurable privacy masking. [Original prototype](https://github.com/GokZ465/resume-parser) | Live on Agensi |
 | [GokZ Student Opportunity Radar](https://agensi.io/skills/gokz-student-opportunity-radar-scholarships-internships) | Turns student scholarship and internship opportunities into eligibility checks, deadline-aware shortlists and structured exports. | Live on Agensi |
-| **GokZ Video Transcriber** | Local Whisper speech recognition, timestamp search and SRT/VTT/SBV caption workflows. | Built and tested |
-| **GokZ Shorts Studio** | Custom-duration video clips, aspect-ratio exports and caption rendering with FFmpeg. [Original prototype](https://github.com/GokZ465/Youtube-shorts) | Built and tested |
+| [GokZ Video Transcriber](https://agensi.io/skills/gokz-video-transcriber-local-speech-timestamped-captions) | Local Whisper speech recognition, timestamp search and SRT/VTT/SBV caption workflows. | Live on Agensi |
+| [GokZ Shorts Studio](https://agensi.io/skills/gokz-shorts-studio-custom-video-clipping-captions) | Custom-duration video clips, aspect-ratio exports and caption rendering with FFmpeg. [Original prototype](https://github.com/GokZ465/Youtube-shorts) | Live on Agensi |
 
 The two media skills passed 34 automated CLI tests in total, including real FFmpeg rendering, plus an offline speech-recognition smoke test. They work independently and can share timestamped transcript data.
 
